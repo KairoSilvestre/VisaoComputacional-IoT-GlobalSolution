@@ -14,11 +14,11 @@ A proposta central é apoiar iniciativas de preservação ambiental costeira, fo
 
 ## Funcionalidades
 
-- 📸 **Detecção em tempo real** de resíduos via câmera usando YOLOv8
-- 🗄️ **Registro automático** em banco de dados SQLite com timestamp, local, tipo e quantidade
-- 📊 **Dashboard interativo** com métricas e gráficos atualizados dinamicamente (Streamlit)
-- 🖥️ **Modo standalone** via terminal (`main.py`) para execução sem interface web
-- ⏱️ Lógica de **debounce de 5 segundos** para evitar registros duplicados do mesmo objeto
+-  **Detecção em tempo real** de resíduos via câmera usando YOLOv8
+-  **Registro automático** em banco de dados SQLite com timestamp, local, tipo e quantidade
+-  **Dashboard interativo** com métricas e gráficos atualizados dinamicamente (Streamlit)
+-  **Modo standalone** via terminal (`main.py`) para execução sem interface web
+-  Lógica de **debounce de 5 segundos** para evitar registros duplicados do mesmo objeto
 
 ---
 
